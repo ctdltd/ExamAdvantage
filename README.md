@@ -90,6 +90,21 @@ Newest first. Note: This changelog shows a history for the program front-end onl
 
 <!-- changelog -->
 
+### 26341.1952 - 2026-12-07
+
+**Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
+
+Faster on large courses on Android, and color themes of your own. Full notes: [ExamAdvantage on GitHub](https://github.com/ctdltd/ExamAdvantage).
+
+**New**
+- **Your own color themes:** Classic Blue, and Make my own theme in Accessibility Options: ten colors and a font, with a live preview and contrast checks. Share a theme as a code or import one.
+- **CompTIA SecAI+ and SecOT+** are now in the built-in course list.
+
+**Fixes**
+- **Android:** large courses such as ISC2 AI Security no longer show "app isn't responding" when you open pages or continue where you left off. Course data now loads and saves in the background.
+
+**Upgrade:** desktop: click **Update now** when the banner appears, or install this version by hand. Android: from the Play Store. Progress, notes, bookmarks and backups carry over.
+
 ### 26341.1457 - 2026-12-07
 
 **Programs:** ExamAdvantage (browser version, final release)
