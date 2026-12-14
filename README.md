@@ -90,6 +90,22 @@ Newest first. Note: This changelog shows a history for the program front-end onl
 
 <!-- changelog -->
 
+### 26348.0755 - 2026-12-14
+
+**Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
+
+A signed Mac app, a Quit button, and room for two new certifying bodies: CSA and IAPP. Full notes: [ExamAdvantage on GitHub](https://github.com/ctdltd/ExamAdvantage).
+
+**New**
+- **Mac:** ExamAdvantage is now a signed, notarized Mac app (DMG for Apple silicon and Intel) that opens with a double-click.
+- **Quit button** in the top bar of the desktop program.
+- **CSA and IAPP tabs** for the CCSK, CCSK Plus, AIGP, CIPM, CIPP/A, CIPP/C, CIPP/E, CIPP/US and CIPT courses, which arrive in a course update.
+
+**Fixes**
+- **Mac:** the program no longer fails to start when AirPlay Receiver holds its port.
+
+**Upgrade:** desktop: click **Update now** when the banner appears, or install this version by hand (Mac: install the new app once from the DMG). Android: from the Play Store. Progress, notes, bookmarks and backups carry over.
+
 ### 26341.1952 - 2026-12-07
 
 **Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
