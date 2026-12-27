@@ -90,6 +90,22 @@ Newest first. Note: This changelog shows a history for the program front-end onl
 
 <!-- changelog -->
 
+### 26361.1611 - 2026-12-27
+
+**Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
+
+Ready for three new certifying bodies: OffSec, GIAC and Hack The Box. Full notes: [ExamAdvantage on GitHub](https://github.com/ctdltd/ExamAdvantage).
+
+**New**
+- **OffSec, GIAC and Hack The Box tabs** for courses that arrive in a coming course update.
+- **Course tabs** wrap to a second row when they don't fit, and an empty tab says when its courses are on the way.
+- **Examulator links** open the right objective in OffSec, GIAC and Hack The Box courses.
+
+**Fixes**
+- **Translation notice** no longer needs a new name each time a certifying body is added.
+
+**Upgrade:** desktop: click **Update now** when the banner appears, or install this version by hand. Android: from the Play Store. iPhone and iPad: from the App Store. Progress, notes, bookmarks and backups carry over.
+
 ### 26360.2220 - 2026-12-26
 
 **Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
