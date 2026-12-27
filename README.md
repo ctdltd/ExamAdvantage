@@ -90,6 +90,24 @@ Newest first. Note: This changelog shows a history for the program front-end onl
 
 <!-- changelog -->
 
+### 26360.2220 - 2026-12-26
+
+**Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
+
+Know where you stand: a calibration score, mastery by exam objective, an exam-readiness meter and a daily goal. Full notes: [ExamAdvantage on GitHub](https://github.com/ctdltd/ExamAdvantage).
+
+**New**
+- **Exam readiness:** your estimated score if the exam were today, against the pass line, with the domain where study helps most.
+- **Mastery by objective:** each official exam objective moves from Studied to Practiced, Proven and Mastered as you answer its pages well.
+- **Calibration score:** how well your self ratings match your results, from Bullseye to Off target.
+- **Daily goal and weekly streak:** a small daily target set from your exam date. Five active days make a week, so days off cost nothing.
+- **Pace to your exam:** whether you're on pace, tight or behind, and how many new objectives a week close the gap.
+
+**Fixes**
+- **Privacy Policy** link on the start screen opens the Exam Advantage policy (it opened Examulator's).
+
+**Upgrade:** desktop: click **Update now** when the banner appears, or install this version by hand. Android: from the Play Store. iPhone and iPad: from the App Store. Progress, notes, bookmarks and backups carry over, and the new scores appear from the progress you already have.
+
 ### 26348.0755 - 2026-12-14
 
 **Programs:** ExamAdvantage2 (Windows, macOS, Linux) · ExamAdvantage (Android APK)
